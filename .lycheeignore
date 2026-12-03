@@ -1,2 +1,2 @@
-linkedin.com
-reddit.com
+# Google Scholar blocks automated requests (HTTP 403), so skip it in link checks.
+https://scholar\.google\.com/.*
