@@ -1,0 +1,15 @@
+{% assign socials = site.data.socials %}
+<div class="contact-links">
+  {% if socials.scholar_userid %}
+    <a href="https://scholar.google.com/citations?user={{ socials.scholar_userid }}">Google Scholar</a>
+  {% endif %}
+  {% if socials.github_username %}
+    <span class="sep">·</span><a href="https://github.com/{{ socials.github_username }}">GitHub</a>
+  {% endif %}
+  {% if socials.linkedin_username %}
+    <span class="sep">·</span><a href="https://www.linkedin.com/in/{{ socials.linkedin_username }}">LinkedIn</a>
+  {% endif %}
+  {% if socials.email %}
+    <span class="sep">·</span><a href="mailto:{{ socials.email | encode_email }}">Email</a>
+  {% endif %}
+</div>

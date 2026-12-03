@@ -1342,3 +1342,18 @@ ninja-keys::part(ninja-input-wrapper) {
   background-color: var(--global-theme-color);
   color: var(--global-text-color);
 }
+
+// Text contact links under the intro on the about page
+.contact-links {
+  margin: 1.5rem 0 0.5rem;
+  padding: 0.7rem 1rem;
+  text-align: center;
+  font-size: 1.05rem;
+  background-color: var(--global-code-bg-color);
+  border-radius: 6px;
+
+  .sep {
+    margin: 0 0.5rem;
+    color: var(--global-text-color-light);
+  }
+}
