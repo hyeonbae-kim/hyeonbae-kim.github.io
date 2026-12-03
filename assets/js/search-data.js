@@ -375,16 +375,20 @@ ninja.data = [{
           window.location.href = "/blog/2015/formatting-and-links/";
         
       },
-    },{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
+    },{id: "news-our-paper-hicm-on-dense-video-captioning-has-been-accepted-to-aaai-2025",
+          title: 'Our paper HiCM² on dense video captioning has been accepted to AAAI 2025!...',
           description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
+          section: "News",},{id: "news-started-my-ph-d-in-the-department-of-artificial-intelligence-at-kyung-hee-university-ami-lab",
+          title: 'Started my Ph.D. in the Department of Artificial Intelligence at Kyung Hee University...',
           description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
+          section: "News",},{id: "news-our-paper-surgx-on-explainable-surgical-phase-recognition-has-been-accepted-to-miccai-2025",
+          title: 'Our paper SurgX on explainable surgical phase recognition has been accepted to MICCAI...',
+          description: "",
+          section: "News",},{id: "news-our-paper-codernet-on-remote-sensing-change-detection-and-captioning-has-been-accepted-to-neurips-2026",
+          title: '🎉 Our paper CoDeRNet on remote sensing change detection and captioning has been...',
+          description: "",
+          section: "News",},{id: "news-recognized-as-a-top-reviewer-at-neurips-2026",
+          title: '🏅 Recognized as a Top Reviewer at NeurIPS 2026.',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
@@ -436,14 +440,21 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%79%6F%75@%65%78%61%6D%70%6C%65.%63%6F%6D", "_blank");
+          window.open("mailto:%68%79%65%6F%6E%62%61%65.%6B%69%6D@%6B%68%75.%61%63.%6B%72", "_blank");
         },
       },{
-        id: 'social-inspire',
-        title: 'Inspire HEP',
+        id: 'social-github',
+        title: 'GitHub',
         section: 'Socials',
         handler: () => {
-          window.open("https://inspirehep.net/authors/1010907", "_blank");
+          window.open("https://github.com/hyeonbae-kim", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/hyeonbae-kim", "_blank");
         },
       },{
         id: 'social-rss',
@@ -457,14 +468,7 @@ ninja.data = [{
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=qc6CJjYAAAAJ", "_blank");
-        },
-      },{
-        id: 'social-custom_social',
-        title: 'Custom_social',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://www.alberteinstein.com/", "_blank");
+          window.open("https://scholar.google.com/citations?user=24T7-A4AAAAJ", "_blank");
         },
       },{
       id: 'light-theme',
