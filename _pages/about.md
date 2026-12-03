@@ -18,6 +18,10 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Hello! I'm **Hyeon Bae Kim**, a Ph.D. student in the **Department of Artificial Intelligence** at **Kyung Hee University**. I'm a member of the **[AMI Lab](https://ami.khu.ac.kr/)**, advised by Prof. Seong Tae Kim.
+Hello! I'm **Hyeon Bae Kim**, a Ph.D. student in the **Department of Artificial Intelligence at Kyung Hee University**. I'm a member of the **[AMI Lab](https://ami.khu.ac.kr/)**, advised by Prof. Seong Tae Kim. Before starting my Ph.D. in March 2025, I received my master's degree from the same department.
 
-My research aims to build AI systems that are **transparent and reliable** enough to be used in real-world, high-stakes domains. I'm broadly interested in **agentic frameworks** and **explainable AI (XAI)**, as well as their applications to the **surgical** and **remote sensing** domains.
+My research aims to build AI systems that are **transparent and reliable** enough to be used in real-world, high-stakes domains. I'm broadly interested in **Multimodal AI**, **Explainable AI (XAI)**, and **Agentic AI**, with a focus on how AI systems understand information, make decisions, and provide meaningful explanations.
+
+My previous research has explored concept-based interpretation of neural networks and multimodal visual understanding, including dense video captioning and remote sensing change captioning. A recurring theme in my work is bridging the gap between internal model representations and human-understandable concepts.
+
+Recently, I've been developing agentic frameworks that enable AI systems to actively acquire relevant information and perform evidence-grounded reasoning. I explore these directions primarily in the **surgical** and **remote sensing** domains, where reliable decision-making and a comprehensive understanding of complex visual environments are essential.
